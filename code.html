@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Alex Mercer - Full Stack Developer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Hanken+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-surface": "#2f3130",
+                        "on-background": "#1a1c1b",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#e6e2df",
+                        "on-secondary-container": "#680018",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "surface-tint": "#5f5e5e",
+                        "primary-fixed": "#e5e2e1",
+                        "tertiary": "#000000",
+                        "surface-container-low": "#f4f3f1",
+                        "inverse-primary": "#c8c6c5",
+                        "surface-container-highest": "#e3e2e0",
+                        "secondary-container": "#fd6673",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#e3e2e0",
+                        "primary-container": "#1c1b1b",
+                        "surface-dim": "#dadad8",
+                        "surface-container-high": "#e9e8e6",
+                        "on-secondary-fixed": "#40000b",
+                        "outline": "#747878",
+                        "background": "#faf9f7",
+                        "on-tertiary-fixed-variant": "#484645",
+                        "tertiary-fixed-dim": "#cac6c4",
+                        "on-primary-container": "#858383",
+                        "surface-bright": "#faf9f7",
+                        "primary": "#000000",
+                        "outline-variant": "#c4c7c7",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#1c1b1a",
+                        "on-error-container": "#93000a",
+                        "secondary": "#af2b3e",
+                        "surface-container": "#efeeec",
+                        "on-surface-variant": "#444748",
+                        "on-primary-fixed-variant": "#474746",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed-dim": "#ffb3b5",
+                        "secondary-fixed": "#ffdada",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed": "#1c1b1b",
+                        "on-tertiary-container": "#868382",
+                        "on-secondary-fixed-variant": "#8e0f28",
+                        "inverse-on-surface": "#f1f1ef",
+                        "on-tertiary-fixed": "#1c1b1a",
+                        "surface": "#faf9f7",
+                        "on-surface": "#1a1c1b",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0rem",
+                        "lg": "0rem",
+                        "xl": "0rem",
+                        "full": "0rem"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "section-gap": "120px",
+                        "gutter": "32px",
+                        "margin-edge": "40px",
+                        "container-max": "1200px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Hanken Grotesk"],
+                        "headline-lg": ["EB Garamond"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-md": ["EB Garamond"],
+                        "headline-lg-mobile": ["EB Garamond"],
+                        "display-lg": ["EB Garamond"],
+                        "body-md": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "700" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "body-lg": ["20px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "500" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "display-lg": ["72px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-secondary selection:text-on-secondary min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="w-full top-0 border-b border-outline-variant dark:border-outline bg-background dark:bg-background transition-all duration-200 ease-in-out">
+<div class="flex justify-between items-center w-full px-margin-edge py-6 max-w-container-max mx-auto">
+<a class="font-headline-md text-headline-md tracking-tighter font-medium text-primary dark:text-on-background" href="#">ARCHIVE</a>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-body-md text-body-md text-secondary dark:text-secondary-fixed font-medium border-b border-secondary" href="#about">Essays</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-300" href="#projects">Projects</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-300" href="#skills">Manifesto</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-300" href="#about">About</a>
+</div>
+<a class="hidden md:inline-flex px-6 py-3 bg-primary text-on-primary font-label-caps text-label-caps uppercase tracking-widest hover:bg-inverse-surface transition-colors" href="#contact">Contact</a>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</nav>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="max-w-container-max mx-auto px-margin-edge pt-32 pb-section-gap grid grid-cols-4 md:grid-cols-12 gap-gutter">
+<div class="col-span-4 md:col-span-9 md:col-start-2 flex flex-col justify-center">
+<span class="font-label-caps text-label-caps uppercase text-secondary mb-8 block tracking-widest">Alex Mercer</span>
+<h1 class="font-display-lg text-display-lg text-primary mb-12">
+                    I build reliable backends and responsive frontends.
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl border-l-2 border-secondary pl-6 italic">
+                    A full stack developer with 5+ years of experience bridging the gap between robust server architecture and intuitive user experiences.
+                </p>
+</div>
+</section>
+<!-- Divider -->
+<div class="max-w-container-max mx-auto px-margin-edge">
+<div class="w-full h-px bg-outline-variant"></div>
+</div>
+<!-- About Section -->
+<section class="max-w-container-max mx-auto px-margin-edge py-section-gap grid grid-cols-4 md:grid-cols-12 gap-gutter" id="about">
+<div class="col-span-4 md:col-span-3">
+<h2 class="font-label-caps text-label-caps uppercase tracking-widest text-on-surface-variant sticky top-32">01 / About</h2>
+</div>
+<div class="col-span-4 md:col-span-7">
+<div class="prose max-w-none">
+<p class="font-body-lg text-body-lg text-primary mb-8 leading-relaxed">
+                        I'm Alex Mercer, a passionate full-stack developer dedicated to crafting elegant solutions to complex technical challenges. My journey in tech began with a deep curiosity for how systems operate under the hood, which naturally led me to backend architecture. However, recognizing that the best technology is invisible to the user, I expanded my expertise to frontend development to ensure seamless end-to-end experiences.
+                    </p>
+<p class="font-body-lg text-body-lg text-primary mb-8 leading-relaxed">
+                        Currently, I'm focused on building highly scalable, performance-driven web applications. I thrive in environments that demand both rigorous engineering standards and a keen eye for design. Whether I'm designing a RESTful API, optimizing database queries, or implementing complex state management on the client side, my goal remains the same: to deliver software that is both powerful and accessible.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Divider -->
+<div class="max-w-container-max mx-auto px-margin-edge">
+<div class="w-full h-px bg-outline-variant"></div>
+</div>
+<!-- Projects Section -->
+<section class="max-w-container-max mx-auto px-margin-edge py-section-gap" id="projects">
+<div class="grid grid-cols-4 md:grid-cols-12 gap-gutter mb-16">
+<div class="col-span-4 md:col-span-3">
+<h2 class="font-label-caps text-label-caps uppercase tracking-widest text-on-surface-variant">02 / Selected Projects</h2>
+</div>
+</div>
+<div class="grid grid-cols-4 md:grid-cols-12 gap-gutter">
+<!-- Project 1 -->
+<div class="col-span-4 md:col-span-12 group cursor-pointer border-t border-outline-variant pt-8 pb-16">
+<div class="grid grid-cols-4 md:grid-cols-12 gap-gutter">
+<div class="col-span-4 md:col-span-5 md:col-start-2">
+<h3 class="font-headline-md text-headline-md text-primary mb-4 group-hover:text-secondary transition-colors">E-commerce Platform</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">A scalable e-commerce solution with real-time inventory management and secure payment processing.</p>
+<div class="flex gap-4">
+<span class="font-label-caps text-label-caps text-on-background bg-surface-container px-3 py-1">Node.js</span>
+<span class="font-label-caps text-label-caps text-on-background bg-surface-container px-3 py-1">React</span>
+<span class="font-label-caps text-label-caps text-on-background bg-surface-container px-3 py-1">PostgreSQL</span>
+</div>
+</div>
+<div class="col-span-4 md:col-span-5 md:col-start-8 mt-8 md:mt-0">
+<div class="aspect-[4/3] bg-surface-container-high w-full overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="A sleek, modern e-commerce dashboard interface displayed on a high-resolution laptop screen, sitting on a minimalist concrete desk. The lighting is bright and clean, emphasizing a professional, high-end tech aesthetic. The UI features stark black and white contrasts with subtle red accents for notifications." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCq9b8qcSWAMXO5-AI53WdxtNDms66rII9rRzvV-qxoytUfyl8DC15XLmDlXZDvGzGVtI3J5eheBU-p73F7wL29l_buY12D3J2PUYlB82o51K4svjaHxeytfehuOkcrSjNfPo5qWFDrXOLWN5TM7w4pQR9nWrLAD7qnnEx77J7Su18bn7nD9Ipsx0p7XkEgWXHTpc7FT6EqcjxvsYFH5VrBlsCsa7MeFOgaY74_pU1U1fghlG-O_Xah"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="col-span-4 md:col-span-12 group cursor-pointer border-t border-outline-variant pt-8 pb-16">
+<div class="grid grid-cols-4 md:grid-cols-12 gap-gutter">
+<div class="col-span-4 md:col-span-5 md:col-start-2">
+<h3 class="font-headline-md text-headline-md text-primary mb-4 group-hover:text-secondary transition-colors">Task Management API</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">A high-performance RESTful API for task management, featuring complex role-based access control and detailed audit logging.</p>
+<div class="flex gap-4">
+<span class="font-label-caps text-label-caps text-on-background bg-surface-container px-3 py-1">Go</span>
+<span class="font-label-caps text-label-caps text-on-background bg-surface-container px-3 py-1">Redis</span>
+<span class="font-label-caps text-label-caps text-on-background bg-surface-container px-3 py-1">Docker</span>
+</div>
+</div>
+<div class="col-span-4 md:col-span-5 md:col-start-8 mt-8 md:mt-0">
+<div class="aspect-[4/3] bg-surface-container-high w-full overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="A conceptual visualization of data flowing through a robust API infrastructure. Abstract geometric data packets moving swiftly through a structured, monochromatic grid environment. The scene is illuminated by striking, high-contrast lighting creating a sophisticated, intellectual mood indicative of backend engineering." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDv7CTlsq6n2MYCJKPuQ7VECmdWjVJAc4rNCJbCbtCVCbjNPsT_btHmQM_PlfvKOQxN_0T-sqJH7B9rkC9o-gS2aBMes8Z5E1cBzVJx32tDpkdceWDx0OLGLoZNMHmfqJ4Y4ZWLDGrLix6n3zDGRNwUciSXsUHI7Gw7Vr9bfQgm0uJod2FtEY6RzT4KTN3FfejmIHQYpPsnsQ0iQBKU2IUJ2o5Yv155EqbzFBCPcO7jOViJfiPQj0QD"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Divider -->
+<div class="max-w-container-max mx-auto px-margin-edge">
+<div class="w-full h-px bg-outline-variant"></div>
+</div>
+<!-- Skills Section -->
+<section class="max-w-container-max mx-auto px-margin-edge py-section-gap grid grid-cols-4 md:grid-cols-12 gap-gutter" id="skills">
+<div class="col-span-4 md:col-span-3">
+<h2 class="font-label-caps text-label-caps uppercase tracking-widest text-on-surface-variant">03 / Technical Arsenal</h2>
+</div>
+<div class="col-span-4 md:col-span-8 md:col-start-5">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary mb-6 border-b border-outline-variant pb-4">Backend</h3>
+<ul class="space-y-4">
+<li class="font-body-lg text-body-lg text-on-surface-variant flex items-center justify-between">Node.js <span class="font-label-caps text-secondary">Expert</span></li>
+<li class="font-body-lg text-body-lg text-on-surface-variant flex items-center justify-between">Python / Django <span class="font-label-caps text-secondary">Advanced</span></li>
+<li class="font-body-lg text-body-lg text-on-surface-variant flex items-center justify-between">PostgreSQL <span class="font-label-caps text-secondary">Expert</span></li>
+<li class="font-body-lg text-body-lg text-on-surface-variant flex items-center justify-between">Redis <span class="font-label-caps text-secondary">Proficient</span></li>
+</ul>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary mb-6 border-b border-outline-variant pb-4">Frontend</h3>
+<ul class="space-y-4">
+<li class="font-body-lg text-body-lg text-on-surface-variant flex items-center justify-between">React / Next.js <span class="font-label-caps text-secondary">Expert</span></li>
+<li class="font-body-lg text-body-lg text-on-surface-variant flex items-center justify-between">TypeScript <span class="font-label-caps text-secondary">Expert</span></li>
+<li class="font-body-lg text-body-lg text-on-surface-variant flex items-center justify-between">Tailwind CSS <span class="font-label-caps text-secondary">Expert</span></li>
+<li class="font-body-lg text-body-lg text-on-surface-variant flex items-center justify-between">Vue.js <span class="font-label-caps text-secondary">Proficient</span></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bottom-0 mt-section-gap border-t border-outline-variant dark:border-outline bg-background dark:bg-background">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center w-full px-margin-edge py-gutter max-w-container-max mx-auto gap-8">
+<div class="font-headline-md text-headline-md text-primary">ARCHIVE</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant">© 2024 ARCHIVE. Last updated: Oct 24</div>
+<div class="flex gap-6">
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors underline opacity-80 hover:opacity-100 transition-opacity" href="#">Twitter</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors underline opacity-80 hover:opacity-100 transition-opacity" href="#">GitHub</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors underline opacity-80 hover:opacity-100 transition-opacity" href="#">LinkedIn</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors underline opacity-80 hover:opacity-100 transition-opacity" href="#">RSS</a>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /* Anchor targets clear the fixed nav instead of hiding under it. */
+    scroll-padding-top: 6rem;
+  }
+
+  /* The paper tint belongs on body, not just the app wrapper: without it the
+     browser paints white behind the page, which flashes on first load and
+     shows through on overscroll. */
+  body {
+    background-color: theme('colors.background');
+    color: theme('colors.on-background');
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
