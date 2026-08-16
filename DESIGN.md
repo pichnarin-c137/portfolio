@@ -1,164 +1,260 @@
 ---
-name: Mono-Editorial
+name: Yohaku
 colors:
-  surface: '#faf9f7'
-  surface-dim: '#dadad8'
-  surface-bright: '#faf9f7'
-  surface-container-lowest: '#ffffff'
-  surface-container-low: '#f4f3f1'
-  surface-container: '#efeeec'
-  surface-container-high: '#e9e8e6'
-  surface-container-highest: '#e3e2e0'
-  on-surface: '#1a1c1b'
-  on-surface-variant: '#444748'
-  inverse-surface: '#2f3130'
-  inverse-on-surface: '#f1f1ef'
-  outline: '#747878'
-  outline-variant: '#c4c7c7'
-  surface-tint: '#5f5e5e'
-  primary: '#000000'
-  on-primary: '#ffffff'
-  primary-container: '#1c1b1b'
-  on-primary-container: '#858383'
-  inverse-primary: '#c8c6c5'
-  secondary: '#af2b3e'
-  on-secondary: '#ffffff'
-  secondary-container: '#fd6673'
-  on-secondary-container: '#680018'
-  tertiary: '#000000'
-  on-tertiary: '#ffffff'
-  tertiary-container: '#1c1b1a'
-  on-tertiary-container: '#868382'
-  error: '#ba1a1a'
-  on-error: '#ffffff'
-  error-container: '#ffdad6'
-  on-error-container: '#93000a'
-  primary-fixed: '#e5e2e1'
-  primary-fixed-dim: '#c8c6c5'
-  on-primary-fixed: '#1c1b1b'
-  on-primary-fixed-variant: '#474746'
-  secondary-fixed: '#ffdada'
-  secondary-fixed-dim: '#ffb3b5'
-  on-secondary-fixed: '#40000b'
-  on-secondary-fixed-variant: '#8e0f28'
-  tertiary-fixed: '#e6e2df'
-  tertiary-fixed-dim: '#cac6c4'
-  on-tertiary-fixed: '#1c1b1a'
-  on-tertiary-fixed-variant: '#484645'
-  background: '#faf9f7'
-  on-background: '#1a1c1b'
-  surface-variant: '#e3e2e0'
+  background: '#f5f2ea'
+  on-background: '#1a1714'
+  surface: '#f5f2ea'
+  surface-bright: '#fbf9f4'
+  surface-dim: '#e5e0d2'
+  surface-container-lowest: '#fbf9f4'
+  surface-container-low: '#f1ede3'
+  surface-container: '#ede9de'
+  surface-container-high: '#e5e0d2'
+  surface-container-highest: '#ddd7c7'
+  surface-variant: '#e5e0d2'
+  on-surface: '#1a1714'
+  on-surface-variant: '#55504a'
+  inverse-surface: '#1a1714'
+  inverse-on-surface: '#f5f2ea'
+  outline: '#7d766b'
+  outline-variant: '#d6d0c4'
+  primary: '#1a1714'
+  on-primary: '#f5f2ea'
+  primary-container: '#2a2621'
+  on-primary-container: '#d6d0c4'
+  inverse-primary: '#d6d0c4'
+  secondary: '#be3a2b'
+  secondary-bright: '#ec6d51'
+  on-secondary: '#f5f2ea'
+  secondary-container: '#f0d5cd'
+  on-secondary-container: '#5c1710'
+  tertiary: '#1b4b5a'
+  on-tertiary: '#f5f2ea'
+  tertiary-container: '#d3dfe4'
+  on-tertiary-container: '#0d2730'
+  error: '#a52a1f'
+  on-error: '#f5f2ea'
+  error-container: '#f0d5cd'
+  on-error-container: '#5c1710'
 typography:
+  display-xl:
+    fontFamily: Shippori Mincho B1
+    fontSize: 80px
+    fontWeight: '500'
+    lineHeight: '1.2'
+    letterSpacing: 0.01em
   display-lg:
-    fontFamily: EB Garamond
-    fontSize: 72px
+    fontFamily: Shippori Mincho B1
+    fontSize: 64px
     fontWeight: '500'
-    lineHeight: '1.1'
-    letterSpacing: -0.02em
+    lineHeight: '1.25'
+    letterSpacing: 0.01em
   headline-lg:
-    fontFamily: EB Garamond
-    fontSize: 48px
+    fontFamily: Shippori Mincho B1
+    fontSize: 40px
     fontWeight: '500'
-    lineHeight: '1.2'
+    lineHeight: '1.35'
+    letterSpacing: 0.01em
   headline-lg-mobile:
-    fontFamily: EB Garamond
-    fontSize: 32px
+    fontFamily: Shippori Mincho B1
+    fontSize: 28px
     fontWeight: '500'
-    lineHeight: '1.2'
+    lineHeight: '1.4'
+    letterSpacing: 0.01em
   headline-md:
-    fontFamily: EB Garamond
-    fontSize: 32px
+    fontFamily: Shippori Mincho B1
+    fontSize: 26px
     fontWeight: '500'
-    lineHeight: '1.3'
+    lineHeight: '1.45'
+    letterSpacing: 0.01em
   body-lg:
-    fontFamily: Hanken Grotesk
-    fontSize: 20px
+    fontFamily: Zen Kaku Gothic New
+    fontSize: 18px
     fontWeight: '400'
-    lineHeight: '1.6'
+    lineHeight: '1.9'
   body-md:
-    fontFamily: Hanken Grotesk
-    fontSize: 16px
+    fontFamily: Zen Kaku Gothic New
+    fontSize: 15px
     fontWeight: '400'
-    lineHeight: '1.6'
+    lineHeight: '1.9'
   label-caps:
-    fontFamily: Hanken Grotesk
-    fontSize: 12px
-    fontWeight: '700'
+    fontFamily: Zen Kaku Gothic New
+    fontSize: 11px
+    fontWeight: '500'
+    lineHeight: '1.0'
+    letterSpacing: 0.18em
+  kanji-mark:
+    fontFamily: Shippori Mincho B1
+    fontSize: 22px
+    fontWeight: '500'
     lineHeight: '1.0'
     letterSpacing: 0.1em
+  vertical-label:
+    fontFamily: Zen Kaku Gothic New
+    fontSize: 13px
+    fontWeight: '500'
+    lineHeight: '1.0'
+    letterSpacing: 0.2em
 spacing:
   unit: 8px
-  container-max: 1200px
+  container-max: 1120px
   gutter: 32px
-  margin-edge: 40px
-  section-gap: 120px
+  margin-edge: 56px
+  section-gap: 180px
+  rail-width: 72px
 ---
 
 ## Brand & Style
 
-The design system is built upon the principles of high-end editorial design and premium tech journalism. It prioritizes information hierarchy, intellectual clarity, and a "quiet luxury" aesthetic. The target audience values long-form content, technical depth, and a distraction-free reading experience.
+The system is named for **余白 (yohaku)** — the blank of a page, and by extension
+*yohaku-no-bi*, the beauty of that blank. It is built on three principles borrowed
+from Japanese composition, and every rule below is downstream of one of them.
 
-The design style is a blend of **Minimalism** and **High-Contrast Bold**. It utilizes generous whitespace (negative space) as a structural element rather than a void. The visual tone is authoritative yet sophisticated, characterized by asymmetrical layouts that break the monotony of standard digital grids, evoking the feeling of a physical, printed journal.
+- **間 (ma)** — the interval. Space is not what's left over after the content; it
+  is a compositional element with its own weight. Intervals should be large, and
+  they should be *uneven* — a page where every gap is identical has rhythm but no
+  breath.
+- **簡素 (kanso)** — simplicity through elimination. Nothing decorative survives
+  unless it carries meaning. This is why the site has no navigation bar: a strip
+  pinned to the top of the viewport spends permanent space on an affordance the
+  reader needs for a moment.
+- **不均整 (fukinsei)** — asymmetry. Centered, balanced layouts read as static.
+  Content sits off-axis; rules stop short of the margin rather than spanning it.
+
+The tone is quiet and deliberate — closer to a letterpress book than a web page.
 
 ## Colors
 
-The palette is strictly curated to ensure maximum readability and a premium feel. 
+The palette is drawn from **伝統色 (dentōshoku)**, the traditional Japanese color
+names, and is deliberately small: paper, ink, and one red.
 
-- **Primary:** A deep charcoal (#1A1A1A) used for primary headers and body text. Avoid pure black to reduce eye strain while maintaining high contrast.
-- **Secondary (Accent):** A refined burgundy (#800020) used sparingly for key call-to-actions, category tags, or active states.
-- **Neutral (Background):** An off-white, paper-like tint (#F9F8F6) provides a warm, sophisticated backdrop that feels more organic than pure white.
-- **Dividers:** Fine, low-opacity lines (#D1D1D1) are used to delineate sections without creating visual noise.
+- **生成り (kinari) `#F5F2EA`** — unbleached washi. The base surface. Warmer and
+  more yellow than a neutral off-white, which is the entire point; a cool white
+  reads as a screen, a warm one reads as paper.
+- **墨 (sumi) `#1A1714`** — ink. Never `#000000`. Ground sumi is a warm,
+  slightly transparent black, and pure black on warm paper looks like a hole in it.
+- **鈍色 (nibiiro) `#55504A`** — the muted gray for secondary text.
+- **銀朱 (ginshu) `#BE3A2B`** — vermilion, the color of a hanko seal. The only
+  saturated color in the system.
+- **真朱 (shinshu) `#EC6D51`** — the same red, opened up for use *on sumi*. Ginshu
+  manages only 3.3:1 against the ink ground and fails AA there; shinshu reaches
+  5.9:1. Use it in the inverted footer and nowhere else — on paper it is too weak.
+- **Rules `#D6D0C4`** — hairlines are *warm*. A cool gray rule on warm paper is
+  the single most common way this palette gets broken.
+
+### The one-seal rule
+
+Vermilion is a **mark, not a color**. It appears the way a seal appears on a
+document: small, deliberate, and rarely. Permitted uses are the active rail item,
+the seal mark, section numerals, status tags, and hover states. It is never a
+background for anything larger than a tag, and never used for body text.
+
+`#BE3A2B` on `#F5F2EA` measures **4.88:1** — it clears WCAG AA for normal text,
+which is what makes it safe on the small labels where it does most of its work.
+Do not lighten it past `#C7402F` (4.53:1), below which it stops passing.
 
 ## Typography
 
-This design system relies on a sophisticated "Serif/Sans" pairing to drive hierarchy. 
+A **mincho / gothic** pairing — the Japanese counterpart to serif / sans, and the
+same division of labor: mincho carries the voice, gothic carries the information.
 
-**EB Garamond** is used for all major headlines and display text. It should be set with tight leading to maintain a cohesive visual block. For large display sizes, use slight negative letter-spacing to enhance the "printed" look.
+**Shippori Mincho B1** sets all headlines and display text. It is a mincho with
+visible brush-stroke terminals, so it needs room: set it with **positive** letter
+spacing (`0.01em`). Never tighten it. Negative tracking closes the counters and
+flattens exactly the stroke modulation that makes the face worth using.
 
-**Hanken Grotesk** serves as the utilitarian workhorse for body copy, labels, and UI elements. Its contemporary, clean geometry contrasts with the classical nature of the serif. 
+**Zen Kaku Gothic New** sets body copy, labels, and UI. Its body leading is
+**1.9** — considerably looser than a Latin-only system would use. This follows
+Japanese setting convention and is also the cheapest way to build ma *inside* a
+paragraph rather than only between blocks.
 
-Use the `label-caps` style for category markers and overlines to provide a modern, structural contrast to the flowing serif headlines.
+Both faces carry Latin and Japanese glyphs, so a bilingual label sets in one
+family without a fallback seam. Body text runs `font-feature-settings: 'palt' 1`
+for proportional kana metrics.
+
+Use `label-caps` for English overlines, `kanji-mark` for the kanji half of a
+section marker, and `vertical-label` for text set in vertical mode.
+
+## Language
+
+Kanji appears on **markers only** — section labels, the index, numerals. All prose
+is English. The kanji is a typographic device that signals the system's origin; it
+is not a claim that the site is Japanese, and it must never carry information a
+reader would miss by not reading it. Every kanji marker is paired with its English
+equivalent, and every kanji link exposes its English name to assistive technology.
 
 ## Layout & Spacing
 
-The layout utilizes a **12-column asymmetrical grid**. While elements align to the grid, they should frequently skip the first column or span unusual column counts (e.g., a 7-column main article with a 3-column sidebar) to create "breathing room" and visual interest.
+A **12-column asymmetrical grid**, deliberately under-filled. Content spans fewer
+columns than it could and starts off the first column, so the blank at the edges is
+structural rather than accidental.
 
-- **Desktop:** 12 columns, 32px gutters, 40px minimum margins. Use large vertical gaps (120px+) between major sections to emphasize the editorial focus.
-- **Tablet:** 8 columns, 24px gutters, 32px margins.
-- **Mobile:** 4 columns, 16px gutters, 20px margins. Headlines scale down significantly to ensure readability without excessive wrapping.
+- **Desktop:** 12 columns, 32px gutters, 56px minimum margins, 1120px maximum
+  measure. 180px between major sections.
+- **Tablet:** 8 columns, 24px gutters, 40px margins.
+- **Mobile:** 4 columns, 16px gutters, 24px margins. Section gaps compress to
+  ~96px; headlines step down to `headline-lg-mobile`.
 
-Alignment should be primarily left-aligned to maintain a strong "axis" of readability.
+The right edge reserves `rail-width` (72px) on desktop for the fixed vertical index.
+Content must never run underneath it.
+
+Alignment is left, on a strong vertical axis. The exception is vertical (tategaki)
+type, which reads top-to-bottom and is reserved for the index rail and section marks.
 
 ## Elevation & Depth
 
-This design system avoids shadows entirely. Depth is communicated through **Tonal Layers** and **Spatial Separation**.
+No shadows. Depth is **tonal layering** and **interval** only.
 
-- **Surfaces:** All elements sit on the base neutral layer. Use the secondary background color (a slightly darker tint of the off-white) only for distinct functional blocks like code snippets or pull-quotes.
-- **Dividers:** Use 1px solid lines to separate content vertically or horizontally. These lines should feel like hairline rules in a magazine.
-- **Interaction:** Depth is signaled by color shifts (e.g., text changing from charcoal to burgundy) rather than physical lifts or shadows.
+- Functional blocks (project panels, quotes) sit on a washi tint one step up from
+  the base surface.
+- Hairline rules at 1px, in the warm rule color, never heavier — and only where
+  they separate content. See Components → Rules.
+- The closing footer inverts to sumi — the one dark field on the page, which works
+  because it terminates the document rather than interrupting it.
+- Interaction is signaled by a shift to vermilion, never by a lift.
 
 ## Shapes
 
-The shape language is strictly **Sharp**. 
-
-There are no rounded corners in this design system. All containers, buttons, input fields, and image frames must use 90-degree angles. This reinforces the architectural, grid-based nature of the editorial style.
+Strictly **sharp**. No rounded corners anywhere — containers, tags, images, the seal.
+`borderRadius` is forced to `0` at every step of the scale, `full` included. The
+right angle is what makes the grid and the seal read as printed rather than rendered.
 
 ## Components
 
-### Buttons
-Buttons are rectangular with 0px radius.
-- **Primary:** Solid Charcoal background with Neutral text.
-- **Secondary:** Transparent background with a 1px Charcoal border.
-- **Text Button:** Bold Sans-Serif with a 1px underline, using the Accent color for hover states.
+### Index Rail
+Replaces the navigation bar. Fixed to the right edge, vertically centered, with each
+section's kanji set in `vertical-rl` writing mode. The active section — the one
+crossing the viewport's middle — is marked in vermilion and given a short tick rule.
+Desktop only; on mobile the footer index takes over.
 
-### Input Fields
-Inputs consist of a bottom border only (1px Charcoal), mimicking a signature line. Labels use the `label-caps` style and sit above the line. Error states transition the bottom border to the Accent color.
+### Seal Mark
+A sharp vermilion square holding vertical type, used **once** per page. It is the
+signature at the end of a document, and its power is entirely in its scarcity.
 
-### Cards
-Cards do not have borders or shadows. They are defined by their content's alignment to the grid and a hairline divider at the top. Images within cards should always be full-width to the card container.
+### Section Marker
+Kanji numeral, then the kanji name, then the English name in `label-caps` beneath.
+Sticky on desktop so the marker stays with the reader down a long column.
+
+### Rules
+**A rule must separate content, never decorate it.** Hairlines are allowed only
+between things a reader would otherwise run together — one job entry and the next,
+one project row and the next, the rows of a contact list, the items of a skill list.
+
+There are no ornamental rules: no trailing stroke after a wordmark, no tick beneath
+a section marker, no divider between sections. Those were tempting because a thin
+line looks tasteful, but a rule drawn where nothing needs separating is decoration
+pretending to be structure — and in a system whose whole claim is that blank space
+does the work, it is the blank space that should divide one section from the next.
+Sections are separated by the 180px `section-gap` and nothing else.
 
 ### Lists
-Lists are separated by full-bleed hairline dividers. Use the `label-caps` style for list headers and ensure generous vertical padding (24px+) between list items to maintain the "premium" feel.
+Separated by hairlines, with 24px+ vertical padding. Bullet markers are a small
+vermilion square, not an em-dash or a disc.
 
-### Pull-Quotes
-A signature component: set in large EB Garamond, italicized, and centered or asymmetrically placed. Use a 2px vertical line of the Accent color to the left to denote the quote.
+### Tags
+Rectangular, 1px warm border, `label-caps` type. A status tag inverts to solid
+vermilion — this is the tag equivalent of a seal, so only one kind of thing gets it.
+
+### Links
+Body links carry a 1px underline in the rule color, shifting to vermilion on hover.
+No color change without the underline; no underline removal on hover.

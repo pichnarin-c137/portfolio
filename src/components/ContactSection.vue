@@ -9,15 +9,15 @@ import SectionLabel from './SectionLabel.vue'
     class="max-w-container-max mx-auto px-margin-edge py-section-gap grid grid-cols-4 md:grid-cols-12 gap-gutter"
   >
     <div class="col-span-4 md:col-span-3">
-      <SectionLabel :text="contact.label" />
+      <SectionLabel :label="contact.label" />
     </div>
 
     <div class="col-span-4 md:col-span-8 md:col-start-5">
-      <h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-6">
+      <h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-8">
         {{ contact.heading }}
       </h3>
 
-      <p class="font-body-lg text-body-lg text-on-surface-variant mb-12 max-w-xl">
+      <p class="font-body-lg text-body-lg text-on-surface-variant mb-16 max-w-xl">
         {{ contact.blurb }}
       </p>
 
@@ -25,10 +25,10 @@ import SectionLabel from './SectionLabel.vue'
         <div
           v-for="channel in contact.channels"
           :key="channel.label"
-          class="flex flex-col md:flex-row md:items-baseline gap-1 md:gap-8 py-5 border-t border-outline-variant"
+          class="flex flex-col md:flex-row md:items-baseline gap-1 md:gap-8 py-6 border-t border-outline-variant"
         >
           <dt
-            class="font-label-caps text-label-caps uppercase tracking-widest text-on-surface-variant md:w-32 shrink-0"
+            class="font-label-caps text-label-caps uppercase text-on-surface-variant md:w-32 shrink-0"
           >
             {{ channel.label }}
           </dt>

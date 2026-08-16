@@ -9,14 +9,14 @@ import SectionLabel from './SectionLabel.vue'
     class="max-w-container-max mx-auto px-margin-edge py-section-gap grid grid-cols-4 md:grid-cols-12 gap-gutter"
   >
     <div class="col-span-4 md:col-span-3">
-      <SectionLabel :text="skills.label" />
+      <SectionLabel :label="skills.label" />
     </div>
 
     <div class="col-span-4 md:col-span-8 md:col-start-5">
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
         <div v-for="group in skills.groups" :key="group.heading">
           <h3
-            class="font-headline-md text-headline-md text-primary mb-6 border-b border-outline-variant pb-4"
+            class="font-headline-md text-headline-md text-primary mb-8 border-b border-outline-variant pb-5"
           >
             {{ group.heading }}
           </h3>
@@ -31,7 +31,7 @@ import SectionLabel from './SectionLabel.vue'
               <!-- Renders only when a level is filled in; see portfolio.js -->
               <span
                 v-if="skill.level"
-                class="font-label-caps text-label-caps uppercase tracking-widest text-secondary whitespace-nowrap"
+                class="font-label-caps text-label-caps uppercase text-secondary whitespace-nowrap"
               >
                 {{ skill.level }}
               </span>

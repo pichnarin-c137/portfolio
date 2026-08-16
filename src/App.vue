@@ -1,6 +1,5 @@
 <script setup>
-import TopNav from './components/TopNav.vue'
-import HairRule from './components/HairRule.vue'
+import IndexRail from './components/IndexRail.vue'
 import HeroSection from './components/HeroSection.vue'
 import AboutSection from './components/AboutSection.vue'
 import ExperienceSection from './components/ExperienceSection.vue'
@@ -14,19 +13,18 @@ import SiteFooter from './components/SiteFooter.vue'
   <div
     class="bg-background text-on-background antialiased selection:bg-secondary selection:text-on-secondary min-h-screen flex flex-col"
   >
-    <TopNav />
+    <IndexRail />
 
-    <main class="flex-grow">
+    <!-- The rail is fixed to the right edge, so the document reserves its width
+         rather than letting content slide underneath it. -->
+    <!-- No dividers between sections: the 180px gap does the separating on its
+         own, which is the ma principle taken at its word. -->
+    <main class="flex-grow md:pr-rail-width">
       <HeroSection />
-      <HairRule />
       <AboutSection />
-      <HairRule />
       <ExperienceSection />
-      <HairRule />
       <ProjectsSection />
-      <HairRule />
       <SkillsSection />
-      <HairRule />
       <ContactSection />
     </main>
 

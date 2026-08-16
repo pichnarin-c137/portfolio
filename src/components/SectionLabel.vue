@@ -1,18 +1,40 @@
 <script setup>
-// The numbered overline that opens every section ("01 / ABOUT"). Sticky on
-// desktop so the marker stays with the reader down a long column, which is the
-// editorial convention the mockup borrows from print sidenotes.
+/**
+ * The marker that opens every section: kanji numeral, kanji name, English name.
+ *
+ * The heading element wraps both scripts, so its accessible name comes out as
+ * "概要 About" — the English is always present rather than left implicit in a
+ * glyph an English reader cannot sound out. The numeral is an ornament and is
+ * hidden from assistive tech; document order already conveys it.
+ *
+ * Sticky on desktop so the marker stays with the reader down a long column.
+ */
 defineProps({
-  text: { type: String, required: true },
+  // { num, kanji, en } — see the section exports in data/portfolio.js
+  label: { type: Object, required: true },
   sticky: { type: Boolean, default: true },
 })
 </script>
 
 <template>
-  <h2
-    class="font-label-caps text-label-caps uppercase tracking-widest text-on-surface-variant"
-    :class="sticky ? 'md:sticky md:top-32' : ''"
-  >
-    {{ text }}
-  </h2>
+  <div :class="sticky ? 'md:sticky md:top-32' : ''">
+    <span
+      lang="ja"
+      class="font-kanji-mark text-kanji-mark text-secondary block mb-6"
+      aria-hidden="true"
+    >
+      {{ label.num }}
+    </span>
+
+    <h2>
+      <span lang="ja" class="font-headline-md text-headline-md text-primary block font-palt">
+        {{ label.kanji }}
+      </span>
+      <span
+        class="font-label-caps text-label-caps uppercase text-on-surface-variant block mt-3"
+      >
+        {{ label.en }}
+      </span>
+    </h2>
+  </div>
 </template>

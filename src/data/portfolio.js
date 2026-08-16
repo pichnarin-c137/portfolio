@@ -14,6 +14,11 @@ import portraitUrl from '../assets/portrait.jpg'
 export const profile = {
   name: 'Narin Pich',
   wordmark: 'NARIN PICH',
+  // The name in katakana, as the owner writes it. Sits under the Latin wordmark
+  // in the hero masthead. Note that Japanese convention usually separates a
+  // foreign given and family name with a middle dot — ナリン・ピッチ — rather
+  // than a space; kept as written here because it is his name to spell.
+  wordmarkJa: 'ナリン ピッチ',
   portrait: portraitUrl,
   portraitAlt: 'Narin Pich',
   role: 'Full Stack Developer',
@@ -21,20 +26,38 @@ export const profile = {
   headline: 'I build the systems teams run their day on.',
   standfirst:
     'Full stack developer in Phnom Penh working across Laravel, Vue, Node, and Spring Boot. Computer Science at CADT. Currently open to full-stack roles.',
+  // The vertical mark beside the hero: 仕事 (shigoto) — "work".
+  heroMark: '仕事',
+  // What the hanko seal stamps. Initials, because DESIGN.md reserves kanji for
+  // markers and a name is content. Swap for a katakana transliteration (ナリン)
+  // if you'd rather the seal read as a name.
+  seal: 'NP',
 }
 
+/**
+ * Section markers, per DESIGN.md's "Language" rule: kanji is a typographic
+ * device on markers only, always paired with its English equivalent, and never
+ * carrying information a reader would lose by not reading it.
+ *
+ *   概要 gaiyō — overview      経歴 keireki — career history
+ *   制作 seisaku — works       技術 gijutsu — skills
+ *   連絡 renraku — contact     目次 mokuji — table of contents
+ */
 export const nav = {
+  // Drives the fixed index rail on desktop and the footer index on mobile.
+  // `en` is the accessible name; `kanji` is only ever the visible mark.
+  index: { kanji: '目次', en: 'Index' },
   links: [
-    { label: 'About', href: '#about' },
-    { label: 'Experience', href: '#experience' },
-    { label: 'Projects', href: '#projects' },
-    { label: 'Skills', href: '#skills' },
+    { num: '一', kanji: '概要', en: 'About', href: '#about' },
+    { num: '二', kanji: '経歴', en: 'Experience', href: '#experience' },
+    { num: '三', kanji: '制作', en: 'Works', href: '#projects' },
+    { num: '四', kanji: '技術', en: 'Skills', href: '#skills' },
+    { num: '五', kanji: '連絡', en: 'Contact', href: '#contact' },
   ],
-  cta: { label: 'Contact', href: '#contact' },
 }
 
 export const about = {
-  label: '01 / About',
+  label: { num: '一', kanji: '概要', en: 'About' },
   paragraphs: [
     "I'm Narin Pich, a full stack developer based in Phnom Penh and a Computer Science student at the Cambodia Academy of Digital Technology. I started out teaching basic programming to high school students who had never written a line of code, and found that explaining a system clearly and building one well demand the same thing: understanding it end to end. That instinct pulled me across the stack rather than into one half of it.",
     "Since then I've shipped attendance platforms, booking systems with live payment integration, and internal onboarding tooling — work that runs from the database schema through the REST API to the screen a person actually uses. I'm at home in Laravel and Vue, Node and Express, Spring Boot and Java, and I care most about the unglamorous parts: clean data models, APIs that behave predictably, and interfaces that don't make people think.",
@@ -43,7 +66,7 @@ export const about = {
 }
 
 export const experience = {
-  label: '02 / Experience',
+  label: { num: '二', kanji: '経歴', en: 'Experience' },
   roles: [
     {
       title: 'Full Stack Developer',
@@ -93,7 +116,7 @@ export const experience = {
  * the index number at the top of that project's panel.
  */
 export const projects = {
-  label: '03 / Selected Projects',
+  label: { num: '三', kanji: '制作', en: 'Selected Works' },
   items: [
     {
       name: 'Customer Onboarding Management System',
@@ -119,7 +142,7 @@ export const projects = {
       name: 'Payroll System',
       kind: 'Freelance Project',
       year: '',
-      // Set `status` on any project to show a burgundy tag in its panel.
+      // Set `status` on any project to stamp a vermilion tag on its panel.
       status: 'In Progress',
       // Deliberately says only what is certain. Replace `summary` with what the
       // system actually handles (pay runs, deductions, payslips, tax reporting —
@@ -134,11 +157,11 @@ export const projects = {
 /**
  * `level` is intentionally blank. The original mockup printed proficiency tags
  * ("Expert", "Advanced") beside each skill; the resume claims no such levels,
- * so none are invented here. Fill any `level` in and the burgundy tag appears
+ * so none are invented here. Fill any `level` in and the vermilion tag appears
  * on that row automatically.
  */
 export const skills = {
-  label: '04 / Technical Arsenal',
+  label: { num: '四', kanji: '技術', en: 'Skills' },
   groups: [
     {
       heading: 'Languages',
@@ -181,7 +204,7 @@ export const skills = {
 }
 
 export const contact = {
-  label: '05 / Contact',
+  label: { num: '五', kanji: '連絡', en: 'Contact' },
   heading: 'Open to full-stack roles.',
   blurb:
     'The fastest way to reach me is email. I read everything and reply to anything with a real question in it.',

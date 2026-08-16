@@ -1,10 +1,11 @@
 /**
- * Mono-Editorial design system.
+ * Yohaku (余白) design system.
  *
- * Tokens are transcribed from DESIGN.md frontmatter (the source of truth) and
- * match the Stitch mockup in code.html one for one. Do not hand-tune values
- * here — change DESIGN.md first, then mirror it.
+ * Tokens are transcribed from DESIGN.md frontmatter (the source of truth). Do
+ * not hand-tune values here — change DESIGN.md first, then mirror it.
  */
+import plugin from 'tailwindcss/plugin'
+
 /** @type {import('tailwindcss').Config} */
 export default {
   darkMode: 'class',
@@ -12,55 +13,47 @@ export default {
   theme: {
     extend: {
       colors: {
-        'inverse-surface': '#2f3130',
-        'on-background': '#1a1c1b',
-        'on-error': '#ffffff',
-        'tertiary-fixed': '#e6e2df',
-        'on-secondary-container': '#680018',
-        'primary-fixed-dim': '#c8c6c5',
-        'surface-tint': '#5f5e5e',
-        'primary-fixed': '#e5e2e1',
-        tertiary: '#000000',
-        'surface-container-low': '#f4f3f1',
-        'inverse-primary': '#c8c6c5',
-        'surface-container-highest': '#e3e2e0',
-        'secondary-container': '#fd6673',
-        'on-tertiary': '#ffffff',
-        'surface-container-lowest': '#ffffff',
-        'surface-variant': '#e3e2e0',
-        'primary-container': '#1c1b1b',
-        'surface-dim': '#dadad8',
-        'surface-container-high': '#e9e8e6',
-        'on-secondary-fixed': '#40000b',
-        outline: '#747878',
-        background: '#faf9f7',
-        'on-tertiary-fixed-variant': '#484645',
-        'tertiary-fixed-dim': '#cac6c4',
-        'on-primary-container': '#858383',
-        'surface-bright': '#faf9f7',
-        primary: '#000000',
-        'outline-variant': '#c4c7c7',
-        'on-primary': '#ffffff',
-        'tertiary-container': '#1c1b1a',
-        'on-error-container': '#93000a',
-        secondary: '#af2b3e',
-        'surface-container': '#efeeec',
-        'on-surface-variant': '#444748',
-        'on-primary-fixed-variant': '#474746',
-        'error-container': '#ffdad6',
-        'secondary-fixed-dim': '#ffb3b5',
-        'secondary-fixed': '#ffdada',
-        error: '#ba1a1a',
-        'on-primary-fixed': '#1c1b1b',
-        'on-tertiary-container': '#868382',
-        'on-secondary-fixed-variant': '#8e0f28',
-        'inverse-on-surface': '#f1f1ef',
-        'on-tertiary-fixed': '#1c1b1a',
-        surface: '#faf9f7',
-        'on-surface': '#1a1c1b',
-        'on-secondary': '#ffffff',
+        background: '#f5f2ea',
+        'on-background': '#1a1714',
+        surface: '#f5f2ea',
+        'surface-bright': '#fbf9f4',
+        'surface-dim': '#e5e0d2',
+        'surface-container-lowest': '#fbf9f4',
+        'surface-container-low': '#f1ede3',
+        'surface-container': '#ede9de',
+        'surface-container-high': '#e5e0d2',
+        'surface-container-highest': '#ddd7c7',
+        'surface-variant': '#e5e0d2',
+        'on-surface': '#1a1714',
+        'on-surface-variant': '#55504a',
+        'inverse-surface': '#1a1714',
+        'inverse-on-surface': '#f5f2ea',
+        // Sits on the washi-tint project panel and nowhere else. Kept dark
+        // enough to clear 3:1 at display size with margin to spare.
+        outline: '#7d766b',
+        'outline-variant': '#d6d0c4',
+        primary: '#1a1714',
+        'on-primary': '#f5f2ea',
+        'primary-container': '#2a2621',
+        'on-primary-container': '#d6d0c4',
+        'inverse-primary': '#d6d0c4',
+        secondary: '#be3a2b',
+        // 真朱 shinshu — vermilion for the inverted footer only. Base ginshu
+        // manages 3.3:1 on sumi and fails AA; this reaches 5.9:1.
+        'secondary-bright': '#ec6d51',
+        'on-secondary': '#f5f2ea',
+        'secondary-container': '#f0d5cd',
+        'on-secondary-container': '#5c1710',
+        tertiary: '#1b4b5a',
+        'on-tertiary': '#f5f2ea',
+        'tertiary-container': '#d3dfe4',
+        'on-tertiary-container': '#0d2730',
+        error: '#a52a1f',
+        'on-error': '#f5f2ea',
+        'error-container': '#f0d5cd',
+        'on-error-container': '#5c1710',
       },
-      // "The shape language is strictly Sharp." — DESIGN.md
+      // "Strictly sharp. No rounded corners anywhere." — DESIGN.md
       borderRadius: {
         DEFAULT: '0rem',
         lg: '0rem',
@@ -69,35 +62,68 @@ export default {
       },
       spacing: {
         unit: '8px',
-        'section-gap': '120px',
+        'section-gap': '180px',
         gutter: '32px',
-        'margin-edge': '40px',
-        'container-max': '1200px',
+        'margin-edge': '56px',
+        'rail-width': '72px',
+        'container-max': '1120px',
       },
       // Declared explicitly so `max-w-container-max` resolves regardless of
       // whether the Tailwind version folds the spacing scale into maxWidth.
       maxWidth: {
-        'container-max': '1200px',
+        'container-max': '1120px',
       },
       fontFamily: {
-        'label-caps': ['Hanken Grotesk', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-        'headline-lg': ['EB Garamond', 'ui-serif', 'Georgia', 'serif'],
-        'body-lg': ['Hanken Grotesk', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-        'headline-md': ['EB Garamond', 'ui-serif', 'Georgia', 'serif'],
-        'headline-lg-mobile': ['EB Garamond', 'ui-serif', 'Georgia', 'serif'],
-        'display-lg': ['EB Garamond', 'ui-serif', 'Georgia', 'serif'],
-        'body-md': ['Hanken Grotesk', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        'display-xl': ['Shippori Mincho B1', 'ui-serif', 'Georgia', 'serif'],
+        'display-lg': ['Shippori Mincho B1', 'ui-serif', 'Georgia', 'serif'],
+        'headline-lg': ['Shippori Mincho B1', 'ui-serif', 'Georgia', 'serif'],
+        'headline-lg-mobile': ['Shippori Mincho B1', 'ui-serif', 'Georgia', 'serif'],
+        'headline-md': ['Shippori Mincho B1', 'ui-serif', 'Georgia', 'serif'],
+        'kanji-mark': ['Shippori Mincho B1', 'ui-serif', 'Georgia', 'serif'],
+        'body-lg': ['Zen Kaku Gothic New', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        'body-md': ['Zen Kaku Gothic New', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        'label-caps': ['Zen Kaku Gothic New', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        'vertical-label': ['Zen Kaku Gothic New', 'ui-sans-serif', 'system-ui', 'sans-serif'],
       },
       fontSize: {
-        'label-caps': ['12px', { lineHeight: '1.0', letterSpacing: '0.1em', fontWeight: '700' }],
-        'headline-lg': ['48px', { lineHeight: '1.2', fontWeight: '500' }],
-        'body-lg': ['20px', { lineHeight: '1.6', fontWeight: '400' }],
-        'headline-md': ['32px', { lineHeight: '1.3', fontWeight: '500' }],
-        'headline-lg-mobile': ['32px', { lineHeight: '1.2', fontWeight: '500' }],
-        'display-lg': ['72px', { lineHeight: '1.1', letterSpacing: '-0.02em', fontWeight: '500' }],
-        'body-md': ['16px', { lineHeight: '1.6', fontWeight: '400' }],
+        'display-xl': ['80px', { lineHeight: '1.2', letterSpacing: '0.01em', fontWeight: '500' }],
+        'display-lg': ['64px', { lineHeight: '1.25', letterSpacing: '0.01em', fontWeight: '500' }],
+        'headline-lg': ['40px', { lineHeight: '1.35', letterSpacing: '0.01em', fontWeight: '500' }],
+        'headline-lg-mobile': [
+          '28px',
+          { lineHeight: '1.4', letterSpacing: '0.01em', fontWeight: '500' },
+        ],
+        'headline-md': ['26px', { lineHeight: '1.45', letterSpacing: '0.01em', fontWeight: '500' }],
+        'kanji-mark': ['22px', { lineHeight: '1.0', letterSpacing: '0.1em', fontWeight: '500' }],
+        'body-lg': ['18px', { lineHeight: '1.9', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '1.9', fontWeight: '400' }],
+        'label-caps': ['11px', { lineHeight: '1.0', letterSpacing: '0.18em', fontWeight: '500' }],
+        'vertical-label': ['13px', { lineHeight: '1.0', letterSpacing: '0.2em', fontWeight: '500' }],
       },
     },
   },
-  plugins: [],
+  plugins: [
+    // Tailwind 3.x ships no writing-mode utilities (they arrived in v4), and
+    // tategaki is load-bearing here — the index rail and the section marks are
+    // both set vertically. Registered by hand rather than scattered as
+    // arbitrary `[writing-mode:vertical-rl]` values across the components.
+    plugin(({ addUtilities }) => {
+      addUtilities({
+        '.writing-vertical-rl': { 'writing-mode': 'vertical-rl' },
+        '.writing-horizontal-tb': { 'writing-mode': 'horizontal-tb' },
+        '.text-upright': { 'text-orientation': 'upright' },
+        '.text-mixed': { 'text-orientation': 'mixed' },
+        // Proportional kana metrics; without it Japanese glyphs sit in fixed
+        // em boxes and open visible gaps around punctuation.
+        '.font-palt': { 'font-feature-settings': "'palt' 1" },
+        // Dissolves an image's bottom edge into the page. The hero portrait
+        // relies on it: multiply hides the studio backdrop, but the photo's own
+        // bottom crop is still a hard horizontal cut without this.
+        '.mask-fade-b': {
+          'mask-image': 'linear-gradient(to bottom, #000 68%, transparent 97%)',
+          '-webkit-mask-image': 'linear-gradient(to bottom, #000 68%, transparent 97%)',
+        },
+      })
+    }),
+  ],
 }
