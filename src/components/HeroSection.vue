@@ -68,8 +68,14 @@ import SealMark from './SealMark.vue'
       `mix-blend-multiply` is what makes the treatment work: the studio backdrop
       is near white, and multiplied against the kinari paper it *becomes* the
       paper. The rectangle disappears and only the figure is left standing on the
-      page. Grayscale plus a contrast nudge takes it to sumi, and `mask-fade-b`
-      dissolves the photo's own bottom crop, which is otherwise a hard cut.
+      page. `mask-fade-b` dissolves the photo's own bottom crop, which is
+      otherwise a hard cut.
+
+      Deliberately NOT desaturated. Grayscale suits the ink palette on paper but
+      drains the skin tones and makes the subject look embalmed — a call this
+      repo had already made once before and which got re-broken here. Multiply
+      against the warm kinari ground ties the photograph to the page well enough
+      on its own; the paper does the tinting, no filter required.
     -->
     <div
       class="w-full h-64 md:h-80 mt-16 lg:mt-0 lg:h-auto lg:absolute lg:inset-y-0 lg:right-0 lg:w-[46%] xl:w-[50%] pointer-events-none select-none"
@@ -80,7 +86,7 @@ import SealMark from './SealMark.vue'
         width="640"
         height="640"
         fetchpriority="high"
-        class="w-full h-full object-contain object-bottom grayscale contrast-[1.12] mix-blend-multiply mask-fade-b"
+        class="w-full h-full object-contain object-bottom mix-blend-multiply mask-fade-b"
       />
     </div>
 
