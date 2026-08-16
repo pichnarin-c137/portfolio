@@ -20,29 +20,36 @@ function isActive(link) {
 }
 
 onMounted(() => {
-  const sections = nav.links.map((link) => document.querySelector(link.href)).filter(Boolean)
-  const footer = document.querySelector('#site-footer')
-  const targets = footer ? [...sections, footer] : sections
+  const sections = new Set(nav.links.map((link) => document.querySelector(link.href)).filter(Boolean))
+  const closing = document.querySelector('[data-closing-block]')
+  // A Set, because the closing block is also the Contact section — observing one
+  // element twice is a no-op, and it needs handling by both branches below.
+  const targets = new Set(closing ? [...sections, closing] : [...sections])
 
-  if (!targets.length) return
+  if (!targets.size) return
 
   // One observer for both jobs, on one rule: -45%/-45% leaves a thin band across
   // the viewport's middle, and whatever crosses that band is what the reader is
   // actually looking at. A truer signal than "topmost visible element".
   //
-  // The footer rides along in the same observer rather than getting its own. It
-  // inverts to sumi, and a rail in ink-on-paper colors would vanish against it —
-  // so once the footer reaches the middle of the viewport the rail retires,
-  // which is also just correct: you have reached the end of the document, and
-  // the footer carries its own index. Tying it to the same band means the rail
-  // stays available while you are still reading Contact, instead of vanishing
-  // the instant the footer's top edge appears.
+  // The closing block rides along in the same observer rather than getting its
+  // own. It is sumi ground, and a rail in ink-on-paper colours would vanish
+  // against it — so once it reaches the middle of the viewport the rail retires,
+  // which is also just correct: you have reached the end of the document and it
+  // carries its own index.
+  //
+  // The two checks below are deliberately not an if/else: the closing block is
+  // the Contact section, so its one entry has to both mark 連絡 active and
+  // retire the rail. Chained as else-if, whichever ran first would silently
+  // swallow the other, and scrolling back up would return a rail with nothing
+  // marked.
   observer = new IntersectionObserver(
     (entries) => {
       for (const entry of entries) {
-        if (entry.target === footer) {
+        if (entry.target === closing) {
           overFooter.value = entry.isIntersecting
-        } else if (entry.isIntersecting) {
+        }
+        if (entry.isIntersecting && sections.has(entry.target)) {
           activeId.value = entry.target.id
         }
       }

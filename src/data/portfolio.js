@@ -24,14 +24,18 @@ export const profile = {
   role: 'Full Stack Developer',
   location: 'Phnom Penh, Cambodia',
   headline: 'I build the systems teams run their day on.',
-  standfirst:
-    'Full stack developer in Phnom Penh working across Laravel, Vue, Node, and Spring Boot. Computer Science at CADT. Currently open to full-stack roles.',
   // The vertical mark beside the hero: 仕事 (shigoto) — "work".
   heroMark: '仕事',
-  // What the hanko seal stamps. Initials, because DESIGN.md reserves kanji for
-  // markers and a name is content. Swap for a katakana transliteration (ナリン)
-  // if you'd rather the seal read as a name.
-  seal: 'NP',
+  /**
+   * What the hanko stamps. Katakana is the correct script for a non-Japanese
+   * name, so this is a real transliteration rather than decoration.
+   *
+   * ナリン is the given name — the 落款 (rakkan) convention, an artist's seal on
+   * their own work. A Japanese 認印, the everyday personal seal, would instead
+   * carry the surname: ピッチ. Either is defensible here; swap the string and
+   * SealMark re-sizes itself around whatever it gets.
+   */
+  seal: 'ナリン',
 }
 
 /**
@@ -58,10 +62,22 @@ export const nav = {
 
 export const about = {
   label: { num: '一', kanji: '概要', en: 'About' },
+  /**
+   * Three rules hold this copy down.
+   *
+   * 1. Say nothing the page already says. The name is the hero masthead; role,
+   *    city, degree and stack are the hero standfirst; the work has its own
+   *    section; "open to roles" is the Contact heading.
+   * 2. Claim nothing that did not happen. No "shipped", no "launched", no "used
+   *    by" — the Checkinme role is the only work that reached real users, and it
+   *    says so itself under Experience. This section stays on outlook, which is
+   *    always true, rather than on outcomes, which have to be earned.
+   * 3. No jargon. Not "data models", "APIs", "end to end" or "the stack" — a
+   *    hiring manager reading twenty of these should catch the point in one pass.
+   */
   paragraphs: [
-    "I'm Narin Pich, a full stack developer based in Phnom Penh and a Computer Science student at the Cambodia Academy of Digital Technology. I started out teaching basic programming to high school students who had never written a line of code, and found that explaining a system clearly and building one well demand the same thing: understanding it end to end. That instinct pulled me across the stack rather than into one half of it.",
-    "Since then I've shipped attendance platforms, booking systems with live payment integration, and internal onboarding tooling — work that runs from the database schema through the REST API to the screen a person actually uses. I'm at home in Laravel and Vue, Node and Express, Spring Boot and Java, and I care most about the unglamorous parts: clean data models, APIs that behave predictably, and interfaces that don't make people think.",
-    "I'm currently open to full-stack roles.",
+    "I started out teaching code to students who'd never written a line. Explaining something clearly and building it well come down to the same thing understanding the whole of it. That's why I work both sides: the part people see and the part they don't.",
+    'I care most about the boring parts: work that behaves the same way every time, and screens nobody has to figure out.',
   ],
 }
 
@@ -189,6 +205,7 @@ export const skills = {
       items: [
         { name: 'Vue', level: '' },
         { name: 'Blade', level: '' },
+        { name: 'Flutter', level: ''},
       ],
     },
     {
@@ -203,29 +220,40 @@ export const skills = {
   ],
 }
 
+/**
+ * The closing block: a compose panel, a status column, and the page's sign-off.
+ *
+ * Nothing here is submitted anywhere. `send` assembles a `mailto:` link and
+ * hands it to the reader's own mail client, so no message ever passes through a
+ * server and there is no form endpoint to maintain or secure.
+ */
 export const contact = {
   label: { num: '五', kanji: '連絡', en: 'Contact' },
-  heading: 'Open to full-stack roles.',
-  blurb:
-    'The fastest way to reach me is email. I read everything and reply to anything with a real question in it.',
-  channels: [
-    { label: 'Email', value: 'pichnarin893@gmail.com', href: 'mailto:[EMAIL_ADDRESS]' },
-    { label: 'Phone', value: '096 811 0770', href: 'tel:+855968110770' },
-    {
-      label: 'GitHub',
-      value: 'github.com/pichnarin-c137',
-      href: 'https://github.com/pichnarin-c137',
-    },
-    { label: 'Location', value: 'Phnom Penh, Cambodia', href: null },
+  address: 'pichnarin893@gmail.com',
+  subjectPlaceholder: 'what this is about',
+  messagePlaceholder: 'say hello',
+  sendHint: 'opens in your own mail client',
+  // The square beside this goes vermilion while `available` is true.
+  status: { available: true, label: 'open to work' },
+  // An IANA zone, not a fixed offset — the clock stays correct through any DST
+  // change wherever this is pointed.
+  timezone: 'Asia/Phnom_Penh',
+  place: 'Phnom Penh',
+  ja: 'お気軽にご連絡ください',
+  /**
+   * Any entry with an empty `href` is skipped at render, so an unfilled slot
+   * costs nothing and shows nothing. Drop your URLs in to switch them on.
+   */
+  links: [
+    { label: 'email', href: 'mailto:pichnarin893@gmail.com' },
+    { label: 'github', href: 'https://github.com/pichnarin-c137' },
+    { label: 'telegram', href: '' },
+    { label: 'linkedin', href: '' },
   ],
 }
 
 export const footer = {
-  // Add { label: 'Résumé', href: './Narin_Pich_Resume.pdf' } once the PDF is
-  // copied into the public/ folder.
-  links: [
-    { label: 'GitHub', href: 'https://github.com/pichnarin' },
-    { label: 'Email', href: 'mailto:pichnarin893@gmail.com' },
-  ],
+  // Outbound links moved into `contact.links` when the footer was folded into
+  // the closing block; there is one list now rather than two that drifted apart.
   copyright: `© ${new Date().getFullYear()} Narin Pich`,
 }

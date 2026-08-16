@@ -84,6 +84,9 @@ export default {
         'body-md': ['Zen Kaku Gothic New', 'ui-sans-serif', 'system-ui', 'sans-serif'],
         'label-caps': ['Zen Kaku Gothic New', 'ui-sans-serif', 'system-ui', 'sans-serif'],
         'vertical-label': ['Zen Kaku Gothic New', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        // System stack on purpose — the closing block's terminal voice costs no
+        // extra font download.
+        terminal: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Consolas', 'monospace'],
       },
       fontSize: {
         'display-xl': ['80px', { lineHeight: '1.2', letterSpacing: '0.01em', fontWeight: '500' }],
@@ -99,6 +102,7 @@ export default {
         'body-md': ['15px', { lineHeight: '1.9', fontWeight: '400' }],
         'label-caps': ['11px', { lineHeight: '1.0', letterSpacing: '0.18em', fontWeight: '500' }],
         'vertical-label': ['13px', { lineHeight: '1.0', letterSpacing: '0.2em', fontWeight: '500' }],
+        terminal: ['14px', { lineHeight: '1.7', letterSpacing: '0.02em', fontWeight: '400' }],
       },
     },
   },

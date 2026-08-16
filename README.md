@@ -25,8 +25,9 @@ needs to be opened to update copy, add a project, or reorder experience.
 | Jobs, bullets, education | `experience` |
 | Projects and their tech stacks | `projects.items` |
 | Skill groups | `skills.groups` |
-| Email, phone, GitHub, location | `contact.channels` |
-| Footer links | `footer.links` |
+| Email address, status, timezone | `contact` |
+| Outbound links (email, github, …) | `contact.links` |
+| Copyright line | `footer.copyright` |
 
 Section markers are objects, not strings — `{ num: '一', kanji: '概要', en: 'About' }`.
 The same shape drives the index rail, the footer index, and the marker at the head

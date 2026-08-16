@@ -89,6 +89,12 @@ typography:
     fontWeight: '500'
     lineHeight: '1.0'
     letterSpacing: 0.1em
+  terminal:
+    fontFamily: ui-monospace
+    fontSize: 14px
+    fontWeight: '400'
+    lineHeight: '1.7'
+    letterSpacing: 0.02em
   vertical-label:
     fontFamily: Zen Kaku Gothic New
     fontSize: 13px

@@ -6,7 +6,6 @@ import ExperienceSection from './components/ExperienceSection.vue'
 import ProjectsSection from './components/ProjectsSection.vue'
 import SkillsSection from './components/SkillsSection.vue'
 import ContactSection from './components/ContactSection.vue'
-import SiteFooter from './components/SiteFooter.vue'
 </script>
 
 <template>
@@ -25,9 +24,9 @@ import SiteFooter from './components/SiteFooter.vue'
       <ExperienceSection />
       <ProjectsSection />
       <SkillsSection />
+      <!-- Closing block: contact panel and sign-off in one. It bleeds past the
+           rail's reserved width on its own, so it stays inside <main>. -->
       <ContactSection />
     </main>
-
-    <SiteFooter />
   </div>
 </template>

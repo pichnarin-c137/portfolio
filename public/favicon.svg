@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Straw hat">
+  <!--
+    A straw hat, drawn for legibility at 16px rather than for detail.
+
+    Favicons render at 16-32px on browser chrome that may be light or dark, so
+    this is a high-contrast silhouette: three flat shapes, one heavy sumi
+    outline, no gradients or fine detail. Anything subtler disappears.
+
+    Sized to fill the canvas. The brim spans 2→62 of 64, so width is effectively
+    maxed out — the only room left to grow was vertical, which is why the crown
+    is tall for a straw hat. Its peak sits at y=18: for a cubic whose two control
+    points share a height c, the apex lands at (base + 3c)/4, hence c=8 against a
+    base of 48.
+
+    Draw order matters — brim, then crown over it, then band. The crown hides the
+    brim's middle, leaving the two side wings that read as a hat seen head-on.
+  -->
+  <g stroke="#1a1714" stroke-width="3.5" stroke-linejoin="round">
+    <ellipse cx="32" cy="48" rx="30" ry="8" fill="#dfc084" />
+    <path d="M16 48 C16 8 48 8 48 48 Z" fill="#ecd6a4" />
+    <path d="M16 38 H48 V48 H16 Z" fill="#be3a2b" />
+  </g>
+</svg>
